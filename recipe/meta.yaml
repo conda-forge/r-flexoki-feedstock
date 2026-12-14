@@ -3,7 +3,7 @@
 
 package:
   name: r-flexoki
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 93e661a72132c54e033547aaa646e386ed094598af2cd1232dbc121e30041524
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
